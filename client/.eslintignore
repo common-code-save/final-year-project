@@ -1,0 +1,4 @@
+dist
+node_modules
+src/App-backup.jsx
+src/App-test.jsx
